@@ -4,7 +4,7 @@
  
 A sovereign data federation protocol for decentralized intelligence and operations platforms. VEIL enables independent nodes (families, organizations, units) to coordinate across trust boundaries without surrendering data sovereignty, using cryptographic proofs instead of centralized access.
  
-VEIL is the core protocol layer of [BLACKLINK OS](https://github.com/YOUR_USERNAME/blacklink-os), developed by Kuester-Kamara Investment LLC.
+VEIL is the core protocol layer of [BLACKLINK OS](https://github.com/Celaris-Industries/BLACKLINK-OS), developed by Kuester-Kamara Investment LLC.
  
 ---
  
